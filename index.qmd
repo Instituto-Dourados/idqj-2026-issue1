@@ -1,0 +1,21 @@
+# Front Matter {#fm-placeholder .unnumbered}
+
+<br>
+
+![](images/cover.png)
+
+<br>
+
+::: {.text-center style="font-size: 0.8rem;"}
+
+ © 2026 Instituto Dourados
+
+All rights reserved.
+
+<br>
+
+Published by **Agile Publishers** in Merced, California.
+
+Agile Publishers is an imprint of _SubtleTea Solutions, LLC_.
+
+:::

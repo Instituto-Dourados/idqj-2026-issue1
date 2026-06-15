@@ -1,0 +1,86 @@
+# _quarto.yml defines how Quarto should process your document, into which
+# formats, and other options.
+#
+# It also defines the structure of the document. See the BOOK OUTLINE below for
+# the specification of the chapters within various `parts` of the book.
+#
+# Author: Matt Turner <matt@mat.phd>
+# Date: 14 June 2026
+#
+
+
+
+########################################
+ ### *** ISSUE DEFINITION BEGINS *** ###
+  ####################################
+
+book:
+
+  ########################################
+   ### *** ISSUE DATA AND METADATA *** ###
+    ####################################
+
+  title: "Instituto Dourados <i style='color: grey; font-size: 0.91rem;'>Quarterly Journal</i>"
+  # subtitle: Quarterly Journal
+  sidebar:
+    logo: images/cover.png
+
+  navbar:
+    collapse: true
+    # pinned: true
+    search: true
+
+  repo-url: https://github.com/instituto-dourados/idqj-2026-issue1
+  repo-branch: main
+  repo-actions: [issue]
+
+
+  ##########################################
+   ######## *** BOOK OUTLINE *** ##########
+    ######################################
+
+  chapters:
+
+    - index.qmd
+    - letters.qmd
+    - research.qmd
+    - estudante_experiencia.qmd
+    - philanthropists_corner.qmd
+
+
+###########################################
+ ### *** PROJECT DEFINITION *** ###
+  #######################################
+
+project:
+  type: book
+
+# bibliography: references.bib
+bibliography: /home/kirby/library/library.bib
+
+format:
+
+
+  html:
+
+    toc: true
+    toc-title: "Chapter contents"
+    html-math-method: katex
+
+    theme:
+      light:
+        - theme-light.scss
+        - styles.scss
+
+      dark:
+        - darkly
+        - theme-dark.scss
+        - styles.scss
+
+    fontsize: 1.0em
+    linestretch: 1.2
+
+    number-sections: false
+    number-depth: 3
+
+  pdf: default
