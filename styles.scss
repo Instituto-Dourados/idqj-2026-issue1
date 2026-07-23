@@ -54,6 +54,11 @@ $navbar-hover: #f4d3e1;
 }
 
 
+.navbar .navbar-title {
+  width: 290px;
+}
+
+
 div#quarto-margin-sidebar ul li a.nav-link.active {
 
   color: $link-color !important;
@@ -221,3 +226,13 @@ div.quarto-title h1 {
 }
 
 
+div.role {
+
+  color: $heading-color;
+  font-size: 1.45rem;
+  font-weight: 300;
+  font-family: 'Source Sans Pro';
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05rem;
+  opacity: 0.85;
+}

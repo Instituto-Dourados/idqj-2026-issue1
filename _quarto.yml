@@ -35,9 +35,9 @@ book:
   repo-actions: [issue]
 
 
-  ##########################################
-   ######## *** BOOK OUTLINE *** ##########
-    ######################################
+  ######################################################
+   ######## *** BOOK/PUBLICATION OUTLINE *** ##########
+    ##################################################
 
   chapters:
 
@@ -49,8 +49,8 @@ book:
 
 
 ###########################################
- ### *** PROJECT DEFINITION *** ###
-  #######################################
+ ###### *** PROJECT DEFINITION *** ######
+  ######################################
 
 project:
   type: book
@@ -64,7 +64,7 @@ format:
   html:
 
     toc: true
-    toc-title: "Chapter contents"
+    toc-title: "Feature Contents"
     html-math-method: katex
 
     theme:
