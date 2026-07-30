@@ -61,9 +61,7 @@ I am proud to introduce myself, Matt Turner, as the Chief Social Scientist of
 Instituto Dourados.
 
 At Instituto Dourados, we do social science research related to Indigenous
-public health and technology use. But social science, the science of how people
-learn from and influence one another in various contexts, shapes my approach
-to management as well.
+public health and technology use.
 
 As the Chief Social Scientist, I have designed our roles and responsibilities
 for _agility_ in our modern world of increasingly urgent deadlines but also
@@ -76,23 +74,45 @@ Archimedes' defensive naval weapon known as the _Arms of God_. These "arms" were
 levers that were many meters long, and provided enough mechanical advantage that
 a team of human operators could hook boats out of the water to crush and capsize
 them. Archimedes is most famous for running through palace halls unclothed,
-yelling, "Eureka!" stimulated by his most famous discovery: that mass and volume
-can be related by _density_, the mass of an object _divided by_ the volume. This
-told his patron that a gift of solid gold was fake because the fake gold was too
-light for the amount of water it displaced when submerged.
+yelling, "Eureka!" That famous "eureka moment" came with his most famous
+discovery: that mass and volume can be related by _density_, the mass of an
+object _divided by_ the volume. Perhaps inventing the concept of density is a
+greater intellectual achievement, but his decisive application of mechanical
+advantage is more instructive for framing the potential for AI augmentation.
 
-Since at least Archimedes' time, then, the study of physics has had immediate
-tangible impact. For social science, however, researchers seem to be both losing
-hope that this could ever happen in their field, but also resistant or unable to
-identify one set of mathematics that could be used to gain general insights that
-could be readily put to concrete use once understood, like Archimedes put the
-mechanical advantage of levers to use in his boat lifter. Part of this is a
-misunderstanding about what science is and how it works that, I believe, obscures our
-abillity to think creatively about how to put social science to work. In short,
-physics seems like it was developed cleanly and linearly because concepts in
-textbooks have existed for at least one century. Past bickering about
-theoretical details and notation have died with the researchers, and
-several generations of consolidated textbooks have been written.
+Social science is much more intrinsically complex than physics. The
+human body alone is the most complex single object we know of,
+thanks to our intricately wired brains.
+Physics had immediate tangible impact before anyone had a name for it.
+Social science has the opposite problem: every human being is practically a born
+social scientist. Our social capacities include the ability to infer what others
+will do or have already done based on body language and other context cues.
+
+
+As a culture we understand little about how science works, and much of what
+became mainstream philosophy of science was founded by a philosopher who failed
+to incorporate any anthropological considerations of what science is really like.
+
+
+I do think physics has lessons for social science, but not in the sense of
+social theories of everything. The lessons come from a realistic historical
+analysis of the development of physics. Physics did not arrive in the form
+presented in university textbooks. They developed through communication, debate,
+and iterative development over the course of centuries. The messiness of the
+development of physics, and similar hard sciences and engineering,
+has been obscured by the passage of time and cultural consolidation.
+
+Social science can benefit from the physicist's strategy of distilling systems
+down to their essentials and create mechanistic models of how parts interact.
+Nancy Cartwright calls this identifying "nature's capacities" [@Cartwright1982]
+To  includes first choosing how to  _algebra_ of those
+capacities.
+
+
+
+### Flipping The Script on Classical _Diffusion of Innovations_
+
+
 
 I am passionate about making sure the most historically
 marginalized are the first to benefit from cutting edge research and the first
@@ -101,7 +121,6 @@ peoples first, and not savvy insiders, we flip the script on the standard idea
 of how innovations diffuse. My research has even shown that
 if minority groups (by size) are educated first, beneficial and adaptive
 behaviors are more readily spread through learning and adopted by others.
-
 
 
 ![](/images/MatthewTurner.png){.float-left height=170px}

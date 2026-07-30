@@ -1,5 +1,34 @@
-## _Experiencias das Estudantes ao Instituto_ <i style='color: grey; font-size: 0.91rem;'>Student Experiences at the Institute</i>
+---
+title: How I Advance Indigenous Public Health Autonomy as an Undergrad Intern
+subtitle: Mariana Barreto Alcantara
+---
 
-### HAVE PHOTO OF MARIANA HERE TO START HER STORY
+<br>
+
+The Instituto Dourados could not do its work without us interns. The
+responsbilities we take on prove it. In my first semester with the Instituto, I
+began taking ownership of a new _code base_, a set of computer files that tell a
+program what analyses to do. In this article I will introduce you to the code
+base, while illustrating what I do as an intern at Instituto Dourados, which I
+hope vividly shares what it's like to be a beginning intern doing research work
+at Instituto Dourados.
+
+
+
+## _Genetic surveillance_ sounds scary, but it lets us "review the tape"
+
+One iconic scene in sports lore is athletes watching video of their past
+performance, and that of their future opponents. Does anything like that exist
+for epidemiology?
+
+It turns out we can review the spread of past diseases if we have been
+"recording" them properly. It is not as simple as cameras in the right places,
+but it is also not to different. However we can use genetic surveillance to know
+what disease is making them sick. If we record the time and place
+testing occurred, we can begin to identify patterns in outbreaks, which can in
+turn be used to focus public health resources on
+
+
+## Software to Visualize COVID-19 Outbreaks in the Reserva
 
 
